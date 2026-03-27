@@ -1,0 +1,16 @@
+# General Ide/OS files
+.idea/
+.vscode/
+*.log
+.DS_Store
+
+# Backend (Spring Boot / Maven)
+banking-backend/target/
+banking-backend/build.log
+banking-backend/.mvn/wrapper/maven-wrapper.jar
+
+# Frontend (Node / React / Vite)
+banking-frontend/node_modules/
+banking-frontend/dist/
+banking-frontend/dist-ssr/
+banking-frontend/*.local
